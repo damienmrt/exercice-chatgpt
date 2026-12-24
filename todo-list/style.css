@@ -1,0 +1,48 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+body {
+  background-color: #1b4332;
+  color: #f6f1e7;
+  text-align: center;
+  min-height: 100vh;
+  display: grid;
+  padding: 24px;
+}
+h1 {
+  font-size: 2rem;
+  text-decoration: underline 2px solid;
+}
+#taskInput {
+  background-color: #f6f1e7;
+  color: #1b4332;
+  padding: 2%;
+  border-radius: 15px;
+  border: none;
+}
+#addTask {
+  background-color: #f6f1e7;
+  color: #1b4332;
+  padding: 2%;
+  border-radius: 15px;
+  border: none;
+  cursor: pointer;
+}
+
+ul {
+  margin-top: 20px;
+  padding: 2%;
+  list-style: none;
+}
+li {
+  padding: 1%;
+  cursor: pointer;
+}
+.terminee {
+  text-decoration: line-through;
+}
